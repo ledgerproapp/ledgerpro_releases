@@ -1,44 +1,44 @@
 {
-  "version": "1.6.34",
-  "tag": "v1.6.34",
-  "asset": "LedgerPro-v1.6.34-win-x64.zip",
-  "downloadUrl": "https://github.com/ledgerproapp/ledgerpro_releases/releases/download/v1.6.34/LedgerPro-v1.6.34-win-x64.zip",
-  "sha256": "8771b0ee7d9f5f9c0b0be4c3d6ac0981f9343e01d35a4d0b323127b2be70bd61",
-  "size": 181500945,
-  "releaseDate": "2026-12-27T16:29:18.504Z",
-  "expiresAt": "2027-06-25T16:29:18.506Z",
+  "version": "1.6.35",
+  "tag": "v1.6.35",
+  "asset": "LedgerPro-v1.6.35-win-x64.zip",
+  "downloadUrl": "https://github.com/ledgerproapp/ledgerpro_releases/releases/download/v1.6.35/LedgerPro-v1.6.35-win-x64.zip",
+  "sha256": "6eeb859b19db96a0ee05105ef5a1bc2152544eb06bcd27323736d7829e311c75",
+  "size": 181527591,
+  "releaseDate": "2026-12-28T12:39:50.866Z",
+  "expiresAt": "2027-06-26T12:39:50.869Z",
   "mandatory": false,
-  "notes": "- Copy record: open a new entry filled in from an existing one (record page and row menu); change the account or the amount and save\n- Export to Excel: amounts are real numbers, so selecting a column shows its total\n- Overpayment: when a collection is higher than the account's open receivables, you are asked before it is saved\n- Staff statement: collections and their refunds are shown in the Account receivable section\n- Save and new: the open installments and the balance are refreshed after every save\n- Day closing: records that could not be posted are named with their document number and, when known, the reason\n- Settings files and the updater: a file briefly held by another program is tried again",
+  "notes": "- Deposits: four new transaction types (deposit given, deposit received and their returns) with their own accounts; they arrive with the country's chart of accounts at the next license check\n- Deposits are not part of the account balance and close no installment; \"Include deposits\" on the account statement and the account page shows them and adds them to the total\n- Assets and liabilities: deposits given and deposits received have their own lines",
   "notesI18n": {
-    "tr": "- Kaydı kopyala: var olan kayıttan dolu yeni form açılır (kayıt sayfası ve satır menüsü); cariyi ya da tutarı değiştirip kaydedin\n- Excel'e aktarma: tutarlar gerçek sayıdır; sütun seçilince toplamı görünür\n- Fazla tahsilat: tahsilat carinin açık alacağını aşıyorsa kaydetmeden önce sorulur\n- Personel ekstresi: tahsilatlar ve iadeleri Cari alacak bölümünde görünür\n- Kaydet ve yeni ekle: açık taksitler ve bakiye her kayıttan sonra yenilenir\n- Gün kapatma: deftere işlenemeyen kayıtlar belge numarasıyla ve biliniyorsa nedeniyle gösterilir\n- Ayar dosyaları ve güncelleyici: başka bir programın kısa süre tuttuğu dosya yeniden denenir",
-    "es": "- Copiar registro: abre un formulario nuevo relleno a partir de un registro existente (página del registro y menú de la fila); cambie la cuenta o el importe y guarde\n- Exportar a Excel: los importes son números reales; al seleccionar una columna se ve su total\n- Cobro en exceso: si un cobro supera las cuentas por cobrar abiertas, se pregunta antes de guardar\n- Extracto del personal: los cobros y sus devoluciones aparecen en la sección Cuenta por cobrar\n- Guardar y nuevo: las cuotas abiertas y el saldo se actualizan después de cada registro\n- Cierre del día: los registros que no se pudieron contabilizar se muestran con su número de documento y, si se conoce, el motivo\n- Archivos de configuración y actualizador: si otro programa retiene brevemente un archivo, se vuelve a intentar",
-    "fr": "- Copier l'écriture : ouvre un nouveau formulaire rempli à partir d'une écriture existante (page de l'écriture et menu de la ligne) ; modifiez le compte ou le montant et enregistrez\n- Exporter vers Excel : les montants sont de vrais nombres ; sélectionner une colonne affiche son total\n- Trop-perçu : si un encaissement dépasse les créances ouvertes du compte, une question est posée avant l'enregistrement\n- Relevé du personnel : les encaissements et leurs remboursements figurent dans la section Créance du compte\n- Enregistrer et nouveau : les échéances ouvertes et le solde sont actualisés après chaque enregistrement\n- Clôture du jour : les écritures non comptabilisées sont indiquées avec leur numéro de pièce et, s'il est connu, le motif\n- Fichiers de réglages et programme de mise à jour : un fichier brièvement retenu par un autre programme est réessayé",
-    "de": "- Buchung kopieren: öffnet ein neues Formular, ausgefüllt aus einer vorhandenen Buchung (Buchungsseite und Zeilenmenü); Konto oder Betrag ändern und speichern\n- Nach Excel exportieren: Beträge sind echte Zahlen; beim Markieren einer Spalte erscheint die Summe\n- Überzahlung: Übersteigt ein Zahlungseingang die offenen Forderungen des Kontos, wird vor dem Speichern gefragt\n- Personalauszug: Zahlungseingänge und ihre Erstattungen stehen im Abschnitt Kontoforderung\n- Speichern und neu: offene Raten und Saldo werden nach jedem Speichern aktualisiert\n- Tagesabschluss: nicht verbuchte Buchungen werden mit Belegnummer und, falls bekannt, mit Grund genannt\n- Einstellungsdateien und Updater: Eine kurz von einem anderen Programm gesperrte Datei wird erneut versucht",
-    "ru": "- Копировать запись: открывает новую форму, заполненную из существующей записи (страница записи и меню строки); измените контрагента или сумму и сохраните\n- Экспорт в Excel: суммы — настоящие числа; при выделении столбца видна сумма\n- Излишек поступления: если поступление больше открытой задолженности, перед сохранением задаётся вопрос\n- Выписка по персоналу: поступления и их возвраты показаны в разделе «Дебиторская задолженность»\n- Сохранить и создать новую: открытые платежи и остаток обновляются после каждого сохранения\n- Закрытие дня: непроведённые записи показаны с номером документа и, если известна, причиной\n- Файлы настроек и обновление: если файл ненадолго занят другой программой, выполняется повторная попытка",
-    "zh": "- 复制记录：根据已有记录打开已填好的新表单（记录页面和行菜单）；修改往来账户或金额后保存\n- 导出到 Excel：金额为真正的数字，选中一列即可看到合计\n- 多收款：收款超过该账户的未结应收款时，保存前会询问\n- 员工对账单：收款及其退回显示在“应收往来”部分\n- 保存并新建：每次保存后，未结分期和余额都会刷新\n- 日结：无法入账的记录会显示单据号，并在已知时显示原因\n- 设置文件和更新程序：文件被其他程序短暂占用时会重试",
-    "ar": "- نسخ السجل: يفتح نموذجًا جديدًا معبأ من سجل موجود (صفحة السجل وقائمة الصف)؛ غيّر الحساب أو المبلغ ثم احفظ\n- تصدير إلى Excel: المبالغ أرقام حقيقية؛ عند تحديد عمود يظهر مجموعه\n- تحصيل زائد: إذا تجاوز التحصيل الذمم المدينة المفتوحة للحساب، يُطرح سؤال قبل الحفظ\n- كشف الموظفين: تظهر التحصيلات ومرتجعاتها في قسم ذمم الحساب المدينة\n- حفظ وجديد: تُحدَّث الأقساط المفتوحة والرصيد بعد كل حفظ\n- إغلاق اليوم: السجلات التي تعذر ترحيلها تظهر برقم المستند، وبالسبب إن كان معروفًا\n- ملفات الإعدادات وبرنامج التحديث: تُعاد المحاولة عندما يحجز برنامج آخر الملف لفترة قصيرة",
-    "id": "- Salin catatan: membuka formulir baru yang terisi dari catatan yang ada (halaman catatan dan menu baris); ubah akun atau jumlah lalu simpan\n- Ekspor ke Excel: jumlah berupa angka sungguhan; pilih satu kolom untuk melihat totalnya\n- Kelebihan penerimaan: jika penerimaan melebihi piutang terbuka akun, Anda ditanya sebelum disimpan\n- Laporan karyawan: penerimaan dan pengembaliannya tampil di bagian Piutang mitra\n- Simpan dan baru: cicilan terbuka dan saldo diperbarui setelah setiap penyimpanan\n- Tutup hari: catatan yang tidak dapat dibukukan ditampilkan dengan nomor dokumen dan, jika diketahui, alasannya\n- Berkas pengaturan dan pembaru: berkas yang sebentar ditahan program lain dicoba lagi",
-    "fa": "- کپی ثبت: فرم تازه‌ای پرشده از ثبت موجود باز می‌کند (صفحهٔ ثبت و منوی سطر)؛ حساب یا مبلغ را تغییر دهید و ذخیره کنید\n- خروجی Excel: مبلغ‌ها عدد واقعی هستند؛ با انتخاب ستون، جمع آن دیده می‌شود\n- دریافت اضافه: اگر دریافت از طلب‌های باز حساب بیشتر باشد، پیش از ذخیره پرسیده می‌شود\n- صورت‌حساب کارکنان: دریافت‌ها و برگشت آن‌ها در بخش «طلب از حساب» نمایش داده می‌شوند\n- ذخیره و جدید: قسط‌های باز و مانده پس از هر ذخیره تازه می‌شوند\n- بستن روز: ثبت‌هایی که در دفتر ثبت نشدند با شماره سند و در صورت معلوم بودن با دلیل نشان داده می‌شوند\n- فایل‌های تنظیمات و به‌روزرسان: فایلی که برنامهٔ دیگری کوتاه‌مدت نگه داشته، دوباره امتحان می‌شود",
-    "nl": "- Registratie kopiëren: opent een nieuw formulier, ingevuld vanuit een bestaande registratie (registratiepagina en rijmenu); wijzig de relatie of het bedrag en sla op\n- Exporteren naar Excel: bedragen zijn echte getallen; selecteer een kolom om het totaal te zien\n- Te veel ontvangen: als een ontvangst hoger is dan de openstaande vorderingen, wordt vóór het opslaan een vraag gesteld\n- Personeelsoverzicht: ontvangsten en hun terugboekingen staan in het deel Vorderingen op relaties\n- Opslaan en nieuw: open termijnen en saldo worden na elke registratie vernieuwd\n- Dagafsluiting: registraties die niet geboekt konden worden, worden getoond met documentnummer en, indien bekend, de reden\n- Instellingsbestanden en updater: een bestand dat kort door een ander programma wordt vastgehouden, wordt opnieuw geprobeerd"
+    "tr": "- Depozito: dört yeni işlem türü (depozito verme, depozito alma ve iadeleri) kendi hesaplarıyla; ülkenin hesap planıyla birlikte sonraki lisans denetiminde gelir\n- Depozito cari bakiyesine katılmaz ve taksit kapatmaz; cari ekstresinde ve cari sayfasında \"Depozito dahil\" ile görünür ve toplama eklenir\n- Varlık ve borç durumu: verilen ve alınan depozitolar kendi satırlarında",
+    "es": "- Depósitos: cuatro nuevos tipos de operación (depósito entregado, depósito recibido y sus devoluciones) con sus propias cuentas; llegan con el plan de cuentas del país en la próxima comprobación de la licencia\n- Los depósitos no forman parte del saldo de la cuenta ni cierran cuotas; \"Incluir depósitos\" en el extracto y en la página de la cuenta los muestra y los suma al total\n- Activos y pasivos: los depósitos entregados y recibidos tienen sus propias líneas",
+    "fr": "- Dépôts : quatre nouveaux types d'opération (dépôt versé, dépôt reçu et leurs restitutions) avec leurs propres comptes ; ils arrivent avec le plan comptable du pays à la prochaine vérification de la licence\n- Les dépôts n'entrent pas dans le solde du compte et ne soldent aucune échéance ; « Inclure les dépôts » sur le relevé et la page du compte les affiche et les ajoute au total\n- Actifs et passifs : les dépôts versés et reçus ont leurs propres lignes",
+    "de": "- Kautionen: vier neue Vorgangstypen (Kaution geleistet, Kaution erhalten und ihre Rückzahlungen) mit eigenen Konten; sie kommen mit dem Kontenplan des Landes bei der nächsten Lizenzprüfung\n- Kautionen zählen nicht zum Kontosaldo und gleichen keine Rate aus; „Kautionen einbeziehen“ im Kontoauszug und auf der Kontoseite zeigt sie und rechnet sie zur Summe\n- Vermögen und Schulden: geleistete und erhaltene Kautionen stehen in eigenen Zeilen",
+    "ru": "- Депозиты: четыре новых типа операций (депозит выдан, депозит получен и их возвраты) с собственными счетами; они придут вместе с планом счетов страны при следующей проверке лицензии\n- Депозиты не входят в остаток счёта и не закрывают платежи по графику; кнопка «С депозитами» в выписке и на странице счёта показывает их и добавляет к итогу\n- Активы и обязательства: выданные и полученные депозиты показаны отдельными строками",
+    "zh": "- 押金：新增四种交易类型（支付押金、收取押金及其退还），并有各自的科目；将在下次许可证检查时随所在国家的科目表一起提供\n- 押金不计入往来账户余额，也不冲销分期；在对账单和账户页面点击“包含押金”即可显示并计入合计\n- 资产与负债：已付押金和已收押金单独列示",
+    "ar": "- التأمينات: أربعة أنواع عمليات جديدة (تأمين مدفوع وتأمين مستلم وردّهما) بحساباتها الخاصة؛ تصل مع دليل حسابات البلد عند التحقق التالي من الترخيص\n- لا تدخل التأمينات في رصيد الحساب ولا تغلق أي قسط؛ زر «تضمين التأمينات» في كشف الحساب وصفحة الحساب يعرضها ويضيفها إلى المجموع\n- الأصول والالتزامات: للتأمينات المدفوعة والمستلمة سطور مستقلة",
+    "id": "- Uang jaminan: empat jenis transaksi baru (uang jaminan dibayar, uang jaminan diterima, dan pengembaliannya) dengan akun sendiri; tiba bersama bagan akun negara pada pemeriksaan lisensi berikutnya\n- Uang jaminan tidak masuk saldo akun dan tidak menutup cicilan; \"Termasuk uang jaminan\" di laporan akun dan halaman akun menampilkannya dan menambahkannya ke total\n- Aset dan kewajiban: uang jaminan dibayar dan diterima memiliki baris sendiri",
+    "fa": "- ودیعه: چهار نوع عملیات تازه (پرداخت ودیعه، دریافت ودیعه و بازگشت آن‌ها) با حساب‌های خودشان؛ همراه با دفتر حساب‌های کشور در بررسی بعدی مجوز می‌رسند\n- ودیعه در ماندهٔ حساب نمی‌آید و قسطی را نمی‌بندد؛ دکمهٔ «با ودیعه‌ها» در صورت‌حساب و صفحهٔ حساب آن را نشان می‌دهد و به جمع می‌افزاید\n- دارایی‌ها و بدهی‌ها: ودیعه‌های پرداختی و دریافتی سطرهای جداگانه دارند",
+    "nl": "- Borg: vier nieuwe transactietypen (borg betaald, borg ontvangen en de terugbetalingen) met eigen rekeningen; ze komen met het rekeningschema van het land bij de volgende licentiecontrole\n- Borg telt niet mee in het saldo van de relatie en sluit geen termijn; \"Inclusief borg\" op het rekeningoverzicht en de relatiepagina toont hem en telt hem bij het totaal op\n- Bezittingen en schulden: betaalde en ontvangen borgsommen staan op eigen regels"
   },
   "assets": {
     "win-x64": {
-      "asset": "LedgerPro-v1.6.34-win-x64.zip",
-      "downloadUrl": "https://github.com/ledgerproapp/ledgerpro_releases/releases/download/v1.6.34/LedgerPro-v1.6.34-win-x64.zip",
-      "sha256": "8771b0ee7d9f5f9c0b0be4c3d6ac0981f9343e01d35a4d0b323127b2be70bd61",
-      "size": 181500945
+      "asset": "LedgerPro-v1.6.35-win-x64.zip",
+      "downloadUrl": "https://github.com/ledgerproapp/ledgerpro_releases/releases/download/v1.6.35/LedgerPro-v1.6.35-win-x64.zip",
+      "sha256": "6eeb859b19db96a0ee05105ef5a1bc2152544eb06bcd27323736d7829e311c75",
+      "size": 181527591
     },
     "mac-arm64": {
-      "asset": "LedgerPro-v1.6.34-mac-arm64.zip",
-      "downloadUrl": "https://github.com/ledgerproapp/ledgerpro_releases/releases/download/v1.6.34/LedgerPro-v1.6.34-mac-arm64.zip",
-      "sha256": "7038e0d2d557759ea1e759796cb429b24ea23421d6d8058054b48ef21a0a57a5",
-      "size": 161637879
+      "asset": "LedgerPro-v1.6.35-mac-arm64.zip",
+      "downloadUrl": "https://github.com/ledgerproapp/ledgerpro_releases/releases/download/v1.6.35/LedgerPro-v1.6.35-mac-arm64.zip",
+      "sha256": "045e4fc9071714e64d4572d1a24abef5f7fc5d818fdd9a1398205d97706ba25d",
+      "size": 161664372
     },
     "linux-x64": {
-      "asset": "LedgerPro-v1.6.34-linux-x64.AppImage",
-      "downloadUrl": "https://github.com/ledgerproapp/ledgerpro_releases/releases/download/v1.6.34/LedgerPro-v1.6.34-linux-x64.AppImage",
-      "sha256": "5307fe04be85b0f6ef7bfae584dca922b73160d86babeb8d4ff4c71fa0ce2a52",
-      "size": 167900709
+      "asset": "LedgerPro-v1.6.35-linux-x64.AppImage",
+      "downloadUrl": "https://github.com/ledgerproapp/ledgerpro_releases/releases/download/v1.6.35/LedgerPro-v1.6.35-linux-x64.AppImage",
+      "sha256": "f4b820566d82df372dfb9c3e831065573f237948a87c326b13577989bbb8c66c",
+      "size": 167912828
     }
   }
 }
